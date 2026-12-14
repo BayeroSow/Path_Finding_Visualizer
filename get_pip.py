@@ -21507,9 +21507,7 @@ import pkgutil
 import shutil
 import sys
 import struct
-import tempfile
-# Useful for very coarse version differentiation.
- 
+
 
 
  

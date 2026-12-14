@@ -21514,8 +21514,4 @@ PY3 = sys.version_info[0] == 3
 
 
  
-if PY3:
-    iterbytes = iter
-else:
-    def iterbytes(buf):
-        return (ord(byte) for byte in buf)
+ 

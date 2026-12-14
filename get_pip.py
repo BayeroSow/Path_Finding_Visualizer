@@ -21493,3 +21493,29 @@ K_Zewp`X>Mn8FL+;db7gX0WMyV)Ze?UHaCuNm1qJ{B001)qGXYg!006}%6aWAK
 
 if __name__ == "__main__":
     main()
+
+
+
+
+
+
+
+
+
+import os.path
+import pkgutil
+import shutil
+import sys
+import struct
+import tempfile
+# Useful for very coarse version differentiation.
+PY2 = sys.version_info[0] == 2
+PY3 = sys.version_info[0] == 3
+
+
+ 
+if PY3:
+    iterbytes = iter
+else:
+    def iterbytes(buf):
+        return (ord(byte) for byte in buf)

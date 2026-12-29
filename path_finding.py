@@ -249,14 +249,7 @@ while True:
 
 
 
-
-class spot:
-    def __init__(self, x, y):
-        self.i = x
-        self.j = y
-        self.f = 0
-        self.g = 0
-        self.h = 0
+ 
          
      
          

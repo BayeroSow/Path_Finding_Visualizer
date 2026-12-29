@@ -260,6 +260,4 @@ class spot:
         self.neighbors = []
         self.previous = None
         self.obs = False
-        self.closed = False
-        self.value = 1
-
+         

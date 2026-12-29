@@ -242,3 +242,24 @@ while True:
     pygame.display.update()
     main()
 
+
+
+
+
+
+
+
+
+class spot:
+    def __init__(self, x, y):
+        self.i = x
+        self.j = y
+        self.f = 0
+        self.g = 0
+        self.h = 0
+        self.neighbors = []
+        self.previous = None
+        self.obs = False
+        self.closed = False
+        self.value = 1
+

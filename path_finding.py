@@ -259,5 +259,5 @@ class spot:
         self.h = 0
         self.neighbors = []
         self.previous = None
-        self.obs = False
+     
          

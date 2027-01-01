@@ -252,9 +252,6 @@ while True:
  if var.get():
         for i in range(len(openSet)):
             openSet[i].show(green, 0)
-
-        for i in range(len(closedSet)):
-            if closedSet[i] != start:
  
 
 

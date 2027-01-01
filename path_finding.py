@@ -255,8 +255,7 @@ while True:
 
         for i in range(len(closedSet)):
             if closedSet[i] != start:
-                closedSet[i].show(red, 0)
-    current.closed = True
+ 
 
 
  

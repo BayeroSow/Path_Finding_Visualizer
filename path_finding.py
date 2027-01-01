@@ -259,8 +259,7 @@ while True:
     current.closed = True
 
 
-while True:
-    ev = pygame.event.poll()
+ 
  
   
  

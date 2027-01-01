@@ -264,7 +264,7 @@ while True:
     if ev.type == pygame.QUIT:
         pygame.quit()
     pygame.display.update()
-    main()
+ 
 
 
 

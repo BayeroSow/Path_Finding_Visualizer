@@ -262,9 +262,7 @@ try:
     from tkinter import ttk
     from tkinter import messagebox
     import os
-except:
-    import install_requirements  # install packages
-
+ 
  
  
     

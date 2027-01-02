@@ -251,7 +251,7 @@ while True:
 
 while True:
     ev = pygame.event.poll()
-    if ev.type == pygame.QUIT:
+    
  
   
     

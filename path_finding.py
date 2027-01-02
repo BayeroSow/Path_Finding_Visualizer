@@ -248,10 +248,7 @@ while True:
 
 
 
-
-while True:
-    ev = pygame.event.poll()
-    
+ 
  
   
     

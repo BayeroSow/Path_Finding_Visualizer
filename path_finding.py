@@ -265,8 +265,7 @@ try:
 except:
     import install_requirements  # install packages
 
-    import pygame
-    import sys
+ 
  
     
     
